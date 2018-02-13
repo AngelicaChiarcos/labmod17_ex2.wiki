@@ -1,4 +1,4 @@
-###Sostegni laterali
+### Sostegni laterali
 Per modellare i sostegni laterali della libreria ho creato dei box e lavorato sui loop andando a inserire dei buchi.
 Ci sono due pezzi, uno più corto, l'altro lungo più del doppio. Ho usato lo stesso procedimento per entrambi.
 Pezzo corto:
@@ -15,11 +15,11 @@ Sul lato sinistro, in basso, ci sono due fori da inserire: servono per il pezzo 
 ![](https://github.com/AngelicaChiarcos/labmod17_ex2/blob/master/img/tutorial/5.png)
 Prima di applicare turbosmooth, applico Crease sui bordi interessati (evito così di deformare l'oggetto, dato che gli spigoli sono netti e i fori sono tondi).
 ![](https://github.com/AngelicaChiarcos/labmod17_ex2/blob/master/img/tutorial/6.png)
-#Ripiani
+### Ripiani
 Creo un box 18x58x2. I fori si trovano sullo spessore, lavoro con lo stesso metodo. Inserisco loop e creo 2 facce ottagonali distanti circa 12 cm tra loro. Face extrude->extrude->crease->turbosmooth
 ![](https://github.com/AngelicaChiarcos/labmod17_ex2/blob/master/img/tutorial/7.png)
-###Giunzione
+### Giunzione
 Pezzo piatto che collega i sostegni laterali: è un box di dimensioni 6x12x2. Presenta due fori, che vanno a combaciare con i due creati a destra o a sinistra nei pezzi modellati in precedenza. Mantengo quindi la stessa distanza che avevo già definito tra i due buchi.
 
-###Viti
+### Viti
 Trovate nel repository comune, quelle che somigliavano alle mie necessità le ho modificate lavorando sui loop.
