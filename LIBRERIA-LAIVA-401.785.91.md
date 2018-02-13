@@ -16,7 +16,7 @@ Sul lato sinistro, in basso, ci sono due fori da inserire: servono per il pezzo 
 Prima di applicare turbosmooth, applico Crease sui bordi interessati (evito così di deformare l'oggetto, dato che gli spigoli sono netti e i fori sono tondi).
 ![](https://github.com/AngelicaChiarcos/labmod17_ex2/blob/master/img/tutorial/6.png)
 ### Ripiani
-Creo un box 18x58x2. I fori si trovano sullo spessore, lavoro con lo stesso metodo. Inserisco loop e creo 2 facce ottagonali distanti circa 12 cm tra loro. Face extrude->extrude->crease->turbosmooth
+Creo un box 24x58x2. I fori si trovano sullo spessore, lavoro con lo stesso metodo. Inserisco loop e creo 2 facce ottagonali distanti circa 12 cm tra loro. Face extrude->extrude->crease->turbosmooth
 ![](https://github.com/AngelicaChiarcos/labmod17_ex2/blob/master/img/tutorial/7.png)
 ### Giunzione
 Pezzo piatto che collega i sostegni laterali: è un box di dimensioni 6x12x2. Presenta due fori, che vanno a combaciare con i due creati a destra o a sinistra nei pezzi modellati in precedenza. Mantengo quindi la stessa distanza che avevo già definito tra i due buchi.
